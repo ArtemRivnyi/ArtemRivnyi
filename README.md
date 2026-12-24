@@ -1,168 +1,97 @@
-# 👋 Hi, I'm Artem
+# Artem Rivnyi
 
-## DevOps Engineer | Site Reliability Engineer | Cloud Architect
+**DevOps & Cloud Engineer** · Co. Wicklow, Ireland · Remote or hybrid · Eligible to work in Ireland without sponsorship
 
-I build robust, scalable, and fully observable production systems using modern cloud-native technologies. From Kubernetes orchestration to full-stack observability pipelines — I automate infrastructure, streamline CI/CD, and ensure maximum reliability.
+I work with AWS, Kubernetes, Terraform, Docker and CI/CD. I'm building [DealShop](https://dealshop.ie), an Irish motors marketplace, and I work on cloud infrastructure at BYOUR, an AI hiring platform. Open to DevOps, cloud and platform roles.
 
-🌍 **Location:** Ireland (Remote)  
-💻 **Focus:** Kubernetes, Terraform, AWS, Observability (Prometheus/Grafana/Loki)  
-📧 **Email:** [artemrivnyi@outlook.com](mailto:artemrivnyi@outlook.com)  
-🔗 **Portfolio:** [artemrivnyi.com](https://artemrivnyi.com)  
-💼 **LinkedIn:** [linkedin.com/in/artem-rivnyi](https://linkedin.com/in/artem-rivnyi)  
-🌐 **Freelancer:** [freelancer.com/u/ArtemRivnyi](https://www.freelancer.com/u/ArtemRivnyi)
+[Portfolio](https://artemrivnyi.com) · [CV (PDF)](https://artemrivnyi.com/docs/Artem.Rivnyi.CV.pdf) · [LinkedIn](https://www.linkedin.com/in/artem-rivnyi) · [Email](mailto:artemrivnyi@outlook.com) · [Freelancer](https://www.freelancer.com/u/ArtemRivnyi)
 
----
+## Projects
 
-## 🛠️ Tech Stack & Tools
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dealshop.ie"><img src="assets/dealshop.webp" alt="DealShop import cost calculator showing a total tax of €3,100"></a>
+<h3>DealShop</h3>
+<p>A motors marketplace for all 32 Irish counties, in English and Irish. The import tax calculator is public. Listings are in a closed pilot, the Android app is in closed beta, and Stripe deposits run in test mode.</p>
+<p>Next.js, Flutter, PostgreSQL · 6,000+ automated tests</p>
+<p><a href="https://dealshop.ie">Website</a> · <a href="https://play.google.com/apps/testing/ie.dealshop.app">Google Play beta</a> · Private repository</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ai-ticket-classifier.onrender.com"><img src="assets/ticket-classifier.webp" alt="AI Ticket Classifier returning a category and priority for a support ticket"></a>
+<h3>AI Ticket Classifier</h3>
+<p>Reads a support ticket and returns its category and priority. Gemini does the sorting, OpenAI takes over if Gemini fails, and keyword rules are the last resort.</p>
+<p>Python, Flask, Redis, Prometheus · 180+ automated tests</p>
+<p><a href="https://ai-ticket-classifier.onrender.com">Live demo</a> · <a href="https://artemrivnyi.com/docs/dual-llm-failover-architecture.html">Case study</a> · <a href="https://github.com/ArtemRivnyi/ai-ticket-classifier">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ua-ie-car-scout-web.onrender.com"><img src="assets/car-scout.webp" alt="Car Scout import cost breakdown with VRT, customs duty and VAT"></a>
+<h3>UA-IE Car Scout</h3>
+<p>Searches Ukrainian and Irish car listings and estimates what it costs to import a car to Ireland: VRT, customs, VAT and NOx. It supports seven sites; the hosted demo currently gets results only from OLX and AUTO.RIA.</p>
+<p>React, Express, Puppeteer · 170+ automated tests</p>
+<p><a href="https://ua-ie-car-scout-web.onrender.com">Live demo</a> · <a href="https://artemrivnyi.com/docs/ua-ie-car-scout-architecture.html">Case study</a> · <a href="https://github.com/ArtemRivnyi/ua-ie-car-scout">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://aws-s3-simulator.onrender.com"><img src="assets/s3-simulator.webp" alt="AWS S3 Simulator dashboard with two buckets and uploaded files"></a>
+<h3>AWS S3 Simulator</h3>
+<p>A small S3-compatible storage service for testing uploads locally without an AWS account, with metrics and logs built in.</p>
+<p>MinIO, Flask, Prometheus, Loki, Grafana</p>
+<p><a href="https://aws-s3-simulator.onrender.com">Live demo</a> · <a href="https://artemrivnyi.com/docs/aws-s3-simulator-architecture.html">Case study</a> · <a href="https://artemrivnyi.com/docs/minio-build-outage.html">Outage report</a> · <a href="https://github.com/ArtemRivnyi/aws-s3-simulator">Source</a></p>
+</td>
+</tr>
+</table>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" />
-</p>
+### More projects
 
----
+| Project | What it is |
+| :--- | :--- |
+| [AI Email Support System](https://github.com/ArtemRivnyi/ai-email-support-clothing-store) | Answers customer emails with a local Gemma 7B model and FAISS search. Includes a Helm chart and Terraform for Amazon EKS. [Case study](https://artemrivnyi.com/docs/ai-email-support-architecture.html) |
+| [Docker and Traefik load balancing](https://github.com/ArtemRivnyi/docker-multi-container-demo) | Three Node.js replicas behind Traefik, with Redis for shared state and a k6 load test. |
+| [Pipeline for artemrivnyi.com](https://github.com/ArtemRivnyi/personal-page-devops) | Linting, 90+ Jest tests and security scans in GitHub Actions, then a Docker deploy on Render. |
+| [Node.js server boilerplate](https://github.com/ArtemRivnyi/my-devops-node-app) | An Express 5 starter with a multi-stage Docker build, 16 tests and Ansible playbooks. |
+| [Bash Toolbox](https://github.com/ArtemRivnyi/bash-toolbox) | 70 small shell scripts for checking Kubernetes, Docker and Linux machines, tested with Bats and ShellCheck. |
+| [Java Algorithms & Performance](https://github.com/ArtemRivnyi/java-algorithms-practice) | QuickSort, graph search and dynamic programming, with JUnit tests and benchmarks. |
+| [AI Fundamentals Practice](https://github.com/ArtemRivnyi/ai-fundamentals-practice) | University lab work in Python: clustering, genetic algorithms and a digit recogniser. |
+| Ansible Training | Practice playbooks for setting up Linux servers and hardening SSH. Private repository. |
 
-## 🚀 Featured Production Projects
+## Experience
 
-### 🇮🇪 [DealShop (dealshop.ie)](https://dealshop.ie) — Irish Marketplace & Automotive Platform (Closed Beta)
+| Role | Company | Dates |
+| :--- | :--- | :--- |
+| Technical Founder & Lead Systems Architect | [DealShop](https://dealshop.ie) | Jun 2026 – Present |
+| DevOps Engineer & Referral Partner | [BYOUR](https://byour.co/) | Jun 2026 – Present |
+| Online Server Technical Support (freelance) | Synergy Guild | Oct 2024 – Dec 2024 |
+| Mobile Application Support & QA Engineer | [AstroMind](https://play.google.com/store/apps/details?id=com.astro.astromind) | Mar 2024 – Aug 2024 |
+| Esports Event Organizer (part-time) | Windigo Arena & Dnipro National University | Mar 2021 – May 2021 |
 
-*Commercial full-stack marketplace and automotive fintech platform serving the Irish market. (Source code under NDA; Live platform in Closed Beta).*
+## Tools
 
-- 📱 **Cross-Platform:** Responsive web app with **Next.js 16 (React)** and native mobile app with **Flutter** (Google Play closed testing).
-- ⚡ **Backend & Infrastructure:** Fast API layer, real-time messaging, and secure 10-state payment escrow processing via **Stripe**.
-- 🛡️ **Enterprise Quality:** 1,000+ automated tests, full English/Gaeilge bilingual parity, and strict GDPR privacy shield.
+- **Cloud and infrastructure:** AWS, Kubernetes, Helm, Terraform, Ansible, Docker, Traefik, Linux
+- **CI/CD and monitoring:** GitHub Actions, GitLab CI/CD, Prometheus, Grafana, Loki
+- **Code and data:** Python, TypeScript, Node.js, Next.js, Flutter, Bash, PostgreSQL, Redis, Neo4j
 
-### 🤖 [AI Ticket Classification SaaS](https://github.com/ArtemRivnyi/ai-ticket-classifier) — [Live Demo](https://ai-ticket-classifier.onrender.com)
+## Education and certificates
 
-*Enterprise AI support ticket triage API with Google Gemini 2.0 Flash and OpenAI fallback.*
+**Bachelor's Degree in Computer Engineering**, Oles Honchar Dnipro National University, 2020 – 2024
 
-- 🧠 **Resilient AI Pipeline:** Google Gemini 2.0 Flash primary classification with automatic OpenAI GPT-4 fallback
-- ⚡ **Batch & Real-Time:** Single `/classify` endpoint and bulk CSV batch processing with Redis-backed rate limiting
-- 📊 **Full Observability:** Built-in Prometheus metrics, Sentry error tracking, and automated CI/CD pipeline
+<details>
+<summary><b>11 certificates</b>, including Neo4j Certified Professional, Docker Foundations and Ubuntu Linux</summary>
+<br>
 
-### 🚗 [UA → IE Car Scout & Import Calculator](https://github.com/ArtemRivnyi/ua-ie-car-scout) — [Live Demo](https://ua-ie-car-scout-web.onrender.com)
+| Certificate | Issuer | Year |
+| :--- | :--- | :--- |
+| [Neo4j Certified Professional](https://graphacademy.neo4j.com/c/24ac5fbb-e01d-4265-86f4-bc3ddd8615cf) | Neo4j GraphAcademy | 2026 |
+| [Agents and Workflows](https://academy.openai.com/public/certificate/adgpbixa0h) | OpenAI Academy | 2026 |
+| [Applied AI Foundations](https://academy.openai.com/public/certificate/lusrtb3r03) | OpenAI Academy | 2026 |
+| [AI Foundations](https://academy.openai.com/public/certificate/elbzr5pdxp) | OpenAI Academy | 2026 |
+| [DevOps Professional Certificate](https://www.linkedin.com/learning/certificates/c40363bb43f80dc44752dc43e24eb94ef3564a230b6a7e3d5b043343e5bc7143) | PagerDuty & LinkedIn | 2025 |
+| [Ubuntu Linux Professional Certificate](https://www.linkedin.com/learning/certificates/1b1991b4f601f8ce5d3281ffcca811ede4d12da7ef5304b5886b3c8cf2e57915/) | Canonical & LinkedIn | 2025 |
+| [Docker Foundations Professional Certificate](https://www.linkedin.com/learning/certificates/48caa33f32917d260c3a75136465fcf429d75ff315ba6783aa1174a631c6dec7) | Docker & LinkedIn | 2025 |
+| [Career Essentials in System Administration](https://www.linkedin.com/learning/certificates/6743a0e037a9098dd84b6392ce200a8f0b28d91ffd45d8327a72196c534b72e4/) | Microsoft & LinkedIn | 2025 |
+| [Generative AI: Prompt Engineering Basics](https://coursera.org/verify/D8B1UZRW39XA) | IBM (Coursera) | 2025 |
+| [Networking Basics](https://www.netacad.com/courses/networking-basics) (course page) | Cisco Networking Academy | 2025 |
+| [Technical Support Fundamentals](https://coursera.org/verify/5F63A6R5AN3A) | Google (Coursera) | 2025 |
 
-*Cross-border automotive market analysis platform and Ireland VRT/Customs import tax calculator.*
-
-- 🔍 **Multi-Source Scraping:** Parallel resilient scrapers for Ukrainian (AutoRia, RST) and Irish (DoneDeal) markets
-- 💶 **Automated Tax Engine:** Dynamic calculation of customs, VAT (23%), NOx levy, and CO₂-based VRT rates with live currency conversion
-- ⚡ **Full-Stack Stack:** React (Vite) responsive UI, Express REST API, Puppeteer stealth scrapers, and Redis caching
-
-### 📧 [AI Email Support System](https://github.com/ArtemRivnyi/ai-email-support-clothing-store) — Kubernetes + Helm + Terraform
-
-*Enterprise-grade privacy-first AI automation platform with local LLMs (Ollama) and RAG.*
-
-- 🚀 **Infrastructure as Code:** Production-ready **Terraform AWS EKS** provisioning with VPC networking
-- ⚙️ **Cloud Native:** Parameterized **Helm charts** for multi-service Kubernetes orchestration
-- 🧠 **Privacy-First AI & RAG:** Local inference with **Ollama (Gemma)** + **FAISS** vector store and Redis Queue (RQ) worker
-
-### 📦 [AWS S3 Simulator](https://github.com/ArtemRivnyi/aws-s3-simulator) — [Live Demo](https://aws-s3-simulator.onrender.com)
-
-*Self-contained S3-compatible object storage simulator built with MinIO and Flask.*
-
-- 🗄️ **S3 Compatibility:** MinIO-powered storage engine fully compatible with AWS SDKs
-- 📊 **Monitoring & Observability:** Integrated **Prometheus** metrics export (`/metrics`) and live health checks
-- 💻 **Web UI:** Interactive dashboard for bucket lifecycle and file management
-
-### 🚀 [DevOps Automated CI/CD Pipeline & Portfolio](https://github.com/ArtemRivnyi/personal-page-devops) — [Live Demo](https://artemrivnyi.com)
-
-*Modern responsive portfolio platform demonstrating enterprise-grade CI/CD and DevOps automation.*
-
-- 🔄 **Fully Automated CI/CD:** GitHub Actions workflows running linting (ESLint, Stylelint), Jest test suites, and zero-downtime Render deployment
-- ⏰ **Activity Heartbeat:** Scheduled cron workflows syncing GitHub contributions daily without manual updates
-- 🧪 **Test Automation:** 78 automated unit and DOM interaction tests verifying responsive UI, navigation, and theme switches
-
-### 🐳 [Docker Multi-Container Microservices & Load Balancing](https://github.com/ArtemRivnyi/docker-multi-container-demo)
-
-*High-availability containerized microservices with Traefik reverse proxy and dynamic horizontal scaling.*
-
-- ⚖️ **Load Balancing & High Availability:** Traefik reverse proxy routing traffic across 3 API replicas with automated health checks
-- ⚡ **Caching & Persistence:** Redis in-memory caching with AOF persistence and isolated Docker bridge networking
-- ☁️ **Infrastructure as Code:** Automated AWS EC2 deployment via **Terraform** and **Ansible** playbooks
-
-### 🚀 [DevOps Automated CI/CD & Local Delivery](https://github.com/ArtemRivnyi/my-devops-node-app)
-
-*Containerized Node.js web service demonstrating automated CI/CD pipelines, testing, and Ansible provisioning.*
-
-- ⚙️ **Local & Remote CI/CD:** Automated PowerShell deployment workflow and GitHub Actions Docker image builds
-- 🧪 **Test Automation:** 16 route integration tests using Jest and Supertest (85%+ code coverage)
-- 📜 **Infrastructure Automation:** Ansible playbooks for automated server provisioning and application runtime setup
-
-### 🧰 [Bash Toolbox (Production SRE & DevOps Suite)](https://github.com/ArtemRivnyi/bash-toolbox)
-
-*Production-tested suite of 70+ modular Linux, Docker, and Kubernetes diagnostics & maintenance utilities.*
-
-- 🧪 **Automated Quality:** Continuous ShellCheck static analysis and Bats test suite with sub-30s CI budget
-- ☸️ **Cloud-Native & SRE:** Zero-dependency CLI tools for k8s pod/restart monitoring, container pruning, SSL verification, and socket audits
-- 🔔 **Stateful Alerting:** Low-noise Telegram notifications with cooldown protection and recovery transitions
-
-### 📜 [Ansible Infrastructure Playbooks (Educational Archive)](https://github.com/ArtemRivnyi/ansible_training)
-
-*Modular Ansible playbooks demonstrating automated configuration management and server hardening.*
-
-- 🔧 **Server Provisioning:** Automated Nginx web server deployment, user permissions, and SSH security baselines
-- 🧪 **Idempotency & Testing:** Reusable roles, inventory management, and syntax-checked tasks across Linux hosts
-
----
-
-## 🎓 Education
-
-- **Bachelor of Science in Computer Engineering** — *Oles Honchar Dnipro National University* (2020 – 2024)
-  - Accredited degree (B24 № 162181) covering computer architecture, distributed systems, operating systems internals, networking protocols, and algorithmic performance analysis.
-
----
-
-## 📜 Verified Certifications & Credentials
-
-| Certificate | Issuer | Verification | Year |
-| :--- | :--- | :--- | :--- |
-| **Neo4j Certified Professional** | Neo4j GraphAcademy | [Verify Credential](https://graphacademy.neo4j.com/c/24ac5fbb-e01d-4265-86f4-bc3ddd8615cf) (ID: `24ac5fbb-e01d-4265-86f4-bc3ddd8615cf`) | 2026 |
-| **Agents and Workflows** | OpenAI Academy | [Verify Credential](https://academy.openai.com/public/certificate/adgpbixa0h) (ID: `adgpbixa0h`) | 2026 |
-| **Applied AI Foundations** | OpenAI Academy | [Verify Credential](https://academy.openai.com/public/certificate/lusrtb3r03) (ID: `lusrtb3r03`) | 2026 |
-| **AI Foundations** | OpenAI Academy | [Verify Credential](https://academy.openai.com/public/certificate/elbzr5pdxp) (ID: `elbzr5pdxp`) | 2026 |
-| **DevOps Professional Certificate** | PagerDuty & LinkedIn | [Verify Credential](https://www.linkedin.com/learning/certificates/c40363bb43f80dc44752dc43e24eb94ef3564a230b6a7e3d5b043343e5bc7143) (ID: `c40363bb43f80dc44752dc43e24eb94ef3564a230b6a7e3d5b043343e5bc7143`) | 2025 |
-| **Ubuntu Linux Professional Certificate** | Canonical & LinkedIn | [Verify Credential](https://www.linkedin.com/learning/certificates/1b1991b4f601f8ce5d3281ffcca811ede4d12da7ef5304b5886b3c8cf2e57915/) (ID: `1b1991b4f601f8ce5d3281ffcca811ede4d12da7ef5304b5886b3c8cf2e57915`) | 2025 |
-| **Career Essentials in System Administration** | Microsoft & LinkedIn | [Verify Credential](https://www.linkedin.com/learning/certificates/6743a0e037a9098dd84b6392ce200a8f0b28d91ffd45d8327a72196c534b72e4/) (ID: `6743a0e037a9098dd84b6392ce200a8f0b28d91ffd45d8327a72196c534b72e4`) | 2025 |
-| **Docker Foundations Professional Certificate** | Docker & LinkedIn | [Verify Credential](https://www.linkedin.com/learning/certificates/48caa33f32917d260c3a75136465fcf429d75ff315ba6783aa1174a631c6dec7) (ID: `48caa33f32917d260c3a75136465fcf429d75ff315ba6783aa1174a631c6dec7`) | 2025 |
-| **Generative AI: Prompt Engineering Basics** | IBM (Coursera) | [Verify Credential](https://coursera.org/verify/D8B1UZRW39XA) (ID: `D8B1UZRW39XA`) | 2025 |
-| **Networking Basics** | Cisco Networking Academy | [Verify Credential](https://www.netacad.com/courses/networking-basics) (ID: `e2d48639-f77a-43bb-bd0c-17adc6c8f2e4`) | 2025 |
-| **Technical Support Fundamentals** | Google (Coursera) | [Verify Credential](https://coursera.org/verify/5F63A6R5AN3A) (ID: `5F63A6R5AN3A`) | 2025 |
-| **Basics of Technical Support** | Google (Coursera) | [Verify Credential](https://coursera.org/verify/EPYJQWWE0SGM) (ID: `EPYJQWWE0SGM`) | 2025 |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ArtemRivnyi&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img src="https://streak-stats.demolab.com/?user=ArtemRivnyi&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArtemRivnyi&layout=compact&theme=radical&hide_border=true" />
-</p>
-
----
-
-> "Building reliable infrastructure today for the scalable products of tomorrow."
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ArtemRivnyi&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+</details>
