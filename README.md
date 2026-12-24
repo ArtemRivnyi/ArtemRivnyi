@@ -61,7 +61,7 @@ I work with AWS, Kubernetes, Terraform, Docker and CI/CD. I'm building [DealShop
 | Role | Company | Dates |
 | :--- | :--- | :--- |
 | Technical Founder & Lead Systems Architect | [DealShop](https://dealshop.ie) | Jun 2026 – Present |
-| DevOps Engineer & Referral Partner | [BYOUR](https://byour.co/) | Jun 2026 – Present |
+| DevOps Engineer | [BYOUR](https://byour.co/) | Jun 2026 – Present |
 | Online Server Technical Support (freelance) | Synergy Guild | Oct 2024 – Dec 2024 |
 | Mobile Application Support & QA Engineer | [AstroMind](https://play.google.com/store/apps/details?id=com.astro.astromind) | Mar 2024 – Aug 2024 |
 | Esports Event Organizer (part-time) | Windigo Arena & Dnipro National University | Mar 2021 – May 2021 |
